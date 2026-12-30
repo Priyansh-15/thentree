@@ -4,7 +4,28 @@
 
 ThenTree is a local-first journal for work and personal milestones. It keeps entries attached to the same topic over time, so you can retrieve a whole project, one branch of it or only the decisions made at the top level.
 
-> **Design preview** · The examples use fictional records. The full app is still to be built. The [blueprint](docs/BLUEPRINT.md) defines the behavior and the [roadmap](docs/ROADMAP.md) breaks it into working releases.
+**Working today** · A local query example with nine fictional records. It filters a topic tree and reconstructs which measurement was verified on a particular date. The journal UI, persistent storage and assistant are planned.
+
+![The March 2025 measurement was corrected from 142 to 124 seconds. A later unverified estimate of 98 seconds stays separate.](history.svg)
+
+## Try it locally
+
+Python 3.10+ is sufficient. The example reads no personal files and makes no network calls.
+
+```sh
+python3 journal.py
+python3 journal.py --topic B --as-of 2025-03-19
+python3 journal.py --topic A --direct --start 2025-01-01 --end 2025-12-31
+python3 -m unittest -v
+```
+
+The default query returns **124 seconds**. Move the knowledge cutoff back to March 19 and it returns **142 seconds**. The last query finds no direct Reporting entries in 2025, even though child topics have records. Compare the source IDs from [journal.py](journal.py) with the [expected records](docs/BLUEPRINT.md).
+
+`--start` and `--end` filter when something happened. `--as-of` filters what had been recorded by a date. Both boundaries are inclusive. Try `--workspace Personal --topic P` for the unrelated project with the same display name.
+
+The [tests](test_journal.py) cover direct entries, descendants, workspace boundaries, dates and corrections. The sample uses a fixed tree and a single metric. Workspace selection filters the sample data. Authentication remains future work.
+
+[Product blueprint](docs/BLUEPRINT.md) · [Release plan](docs/ROADMAP.md)
 
 ## Why I want this
 
@@ -15,6 +36,17 @@ I want to write a couple of sentences when something happens and find the right 
 ## One project, three different questions
 
 Imagine a **Reporting** project (A). It has two branches, **Export** (B) and **Layout** (D). **CSV writer** (C) sits under Export. Each entry belongs directly to one topic.
+
+```mermaid
+flowchart TD
+    A["A · Reporting"] --> B["B · Export"]
+    A --> D["D · Layout"]
+    B --> C["C · CSV writer"]
+    style B fill:#114b47,color:#ffffff
+    style C fill:#114b47,color:#ffffff
+```
+
+The highlighted branch is the complete result scope for **Export**.
 
 | Ask | Include | Leave out |
 | --- | --- | --- |

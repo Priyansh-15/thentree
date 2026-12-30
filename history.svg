@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="310" viewBox="0 0 1080 310" role="img">
+<title>Source E05 corrects E04 from 142 to 124 seconds. The later 98-second estimate remains unverified.</title>
+<rect x="0" y="0" width="1080" height="310" rx="16" fill="#0E1726"/>
+<rect x="34" y="28" width="9" height="23" rx="3" fill="#C4A5FF"/>
+<text x="57" y="47" font-family="Inter,Arial,sans-serif" font-size="18" fill="#C4A5FF" font-weight="700" text-anchor="start">EXPORT TIME    /    EVIDENCE HISTORY</text>
+<text x="1044" y="47" font-family="ui-monospace,Consolas,monospace" font-size="18" fill="#9EADC4" font-weight="400" text-anchor="end">10,000 rows</text>
+<path d="M34 74 L1046 74" stroke="#35465F" stroke-width="2" fill="none" />
+<path d="M42 148 L403 148" stroke="#C4A5FF" stroke-width="3" fill="none" />
+<path d="M403 148 L757 148" stroke="#35465F" stroke-width="3" fill="none" stroke-dasharray="6 7"/>
+<text x="42" y="115" font-family="Inter,Arial,sans-serif" font-size="19" fill="#9EADC4" font-weight="700" text-anchor="start">18 Mar 2025</text>
+<circle cx="42" cy="148" r="9" fill="#F5F8FF"/>
+<text x="42" y="218" font-family="Inter,Arial,sans-serif" font-size="44" fill="#F5F8FF" font-weight="700" text-anchor="start">142 s</text>
+<text x="42" y="264" font-family="ui-monospace,Consolas,monospace" font-size="21" fill="#F5F8FF" font-weight="400" text-anchor="start">E04  /  Original</text>
+<text x="403" y="115" font-family="Inter,Arial,sans-serif" font-size="19" fill="#9EADC4" font-weight="700" text-anchor="start">21 Mar 2025</text>
+<circle cx="403" cy="148" r="9" fill="#65E4BF"/>
+<text x="403" y="218" font-family="Inter,Arial,sans-serif" font-size="44" fill="#65E4BF" font-weight="700" text-anchor="start">124 s</text>
+<text x="403" y="264" font-family="ui-monospace,Consolas,monospace" font-size="21" fill="#65E4BF" font-weight="400" text-anchor="start">E05  /  Corrected</text>
+<text x="757" y="115" font-family="Inter,Arial,sans-serif" font-size="19" fill="#9EADC4" font-weight="700" text-anchor="start">02 Feb 2026</text>
+<circle cx="757" cy="148" r="9" fill="#FFD282"/>
+<text x="757" y="218" font-family="Inter,Arial,sans-serif" font-size="44" fill="#FFD282" font-weight="700" text-anchor="start">98 s</text>
+<text x="757" y="264" font-family="ui-monospace,Consolas,monospace" font-size="21" fill="#FFD282" font-weight="400" text-anchor="start">E08  /  Estimate</text>
+</svg>
