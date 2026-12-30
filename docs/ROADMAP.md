@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Product blueprint](BLUEPRINT.md)
 
-**Status** — Review draft. The separate interactive example uses fictional data. The milestones below describe the application to build.
+**Current stage** — The [command-line example](../journal.py) queries nine fictional sources, including a correction and an unverified estimate. The [tests](../test_journal.py) cover scope, dates and conflicting measurements. Saving real entries and attachments is the next step.
 
 **Working rule** — Use the smallest working version on a real day before moving on. Fix a wrong answer, missing attachment or privacy failure before adding another way to ask questions. No launch date or user quota.
 
