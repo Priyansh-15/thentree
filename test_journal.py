@@ -52,3 +52,13 @@ class JournalTest(unittest.TestCase):
         competing = Entry("X", "B", date(2025, 3, 18), date(2025, 3, 22), 119, True)
         with self.assertRaisesRegex(ValueError, "E05, X"):
             latest_export(sources("Work", "B") + [competing])
+
+    def test_correction_is_visible_on_its_recording_day_only_in_scope(self):
+        day = date(2025, 3, 18)
+        cutoff = dict(start=day, end=day, as_of=date(2025, 3, 21))
+        for topic in ("A", "B"):
+            result = latest_export(sources("Work", topic, **cutoff))
+            self.assertEqual((result.id, result.seconds), ("E05", 124))
+        self.assertEqual(ids("A", direct=True, **cutoff), [])
+        self.assertEqual(ids("D", **cutoff), [])
+        self.assertEqual(sources("Personal", "A", **cutoff), [])

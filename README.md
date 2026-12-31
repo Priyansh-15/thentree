@@ -1,5 +1,9 @@
 # ThenTree
 
+[![ThenTree checks](https://github.com/Priyansh-15/thentree/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Priyansh-15/thentree/actions/workflows/test.yml)
+
+[Start here](START_HERE.md) · [Architecture](ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+
 **Write it once. Trace it years later.**
 
 ThenTree is a local-first journal for work and personal milestones. It keeps entries attached to the same topic over time, so you can retrieve a whole project, one branch of it or only the decisions made at the top level.
@@ -25,7 +29,7 @@ The default query returns **124 seconds**. Move the knowledge cutoff back to Mar
 
 The [tests](test_journal.py) cover direct entries, descendants, workspace boundaries, dates and corrections. The sample uses a fixed tree and a single metric. Workspace selection filters the sample data. Authentication remains future work.
 
-[Product blueprint](docs/BLUEPRINT.md) · [Release plan](docs/ROADMAP.md)
+[Product blueprint](docs/BLUEPRINT.md) · [Save a note and prove its scope after restart](START_HERE.md)
 
 ## Why I want this
 

@@ -1,0 +1,33 @@
+# Local settings and machine output
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/
+private/
+.local/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Local UI and browser runs
+node_modules/
+coverage/
+playwright-report/
+test-results/
+
+# Project data and generated files
+*.sqlite*
+*.db*
+attachments/
+backups/
+journal-data/
